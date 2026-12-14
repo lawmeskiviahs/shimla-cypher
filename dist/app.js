@@ -99,6 +99,7 @@ const catalogue = '<p>New music is on the way. Releases, artwork, credits and of
 const artistCatalogues = new Map([
   ['Eddey', qs('#catalogue-eddey').innerHTML],
   ['Neeraj D Champ', qs('#catalogue-neeraj-d-champ').innerHTML],
+  ['Keedverse', qs('#catalogue-keedverse').innerHTML],
 ]);
 
 qsa('[data-artist]').forEach((button) => button.addEventListener('click', () => {
