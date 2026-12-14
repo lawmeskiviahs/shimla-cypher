@@ -98,6 +98,7 @@ dialog.addEventListener('close', () => {
 const catalogue = '<p>New music is on the way. Releases, artwork, credits and official listening links will appear here.</p><div class="placeholder-row"><span>The catalogue</span><span>Coming soon</span></div>';
 const artistCatalogues = new Map([
   ['Eddey', qs('#catalogue-eddey').innerHTML],
+  ['Neeraj D Champ', qs('#catalogue-neeraj-d-champ').innerHTML],
 ]);
 
 qsa('[data-artist]').forEach((button) => button.addEventListener('click', () => {
