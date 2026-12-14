@@ -96,8 +96,22 @@ dialog.addEventListener('close', () => {
 });
 
 const catalogue = '<p>New music is on the way. Releases, artwork, credits and official listening links will appear here.</p><div class="placeholder-row"><span>The catalogue</span><span>Coming soon</span></div>';
+const artistLinks = {
+  Eddey: [
+    ['Instagram', 'https://www.instagram.com/realeddey/'],
+    ['YouTube', 'https://youtu.be/2KANbcC9rOk'],
+    ['Spotify', 'https://open.spotify.com/track/4GGqHe2Ci1bRYB2PQYsS40'],
+    ['Apple Music', 'https://music.apple.com/in/artist/eddey/1549727819'],
+    ['Amazon Music', 'https://music.amazon.in/artists/B08W38XPDC'],
+    ['YouTube Music', 'https://music.youtube.com/channel/UCbe5iP1NU9A_UBWh95QK5VQ'],
+  ],
+};
 qsa('[data-artist]').forEach((button) => button.addEventListener('click', () => {
-  openDialog(`Artist profile / ${button.dataset.artist}`, '<p>Biography, music and official listening links are coming soon.</p>' + catalogue, button);
+  const links = artistLinks[button.dataset.artist];
+  const content = links
+    ? '<p>Explore Eddey’s profile and music.</p><div class="eyebrow">Find Eddey on</div>' + links.map(([name, url]) => `<a class="placeholder-row" href="${url}" target="_blank" rel="noopener noreferrer"><span>${name}</span><span aria-hidden="true">↗</span></a>`).join('')
+    : '<p>Biography, music and official listening links are coming soon.</p>' + catalogue;
+  openDialog(`Artist profile / ${button.dataset.artist}`, content, button);
 }));
 qsa('[data-platform]').forEach((button) => button.addEventListener('click', () => {
   const url = config.platforms[button.dataset.platform];
