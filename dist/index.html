@@ -42,7 +42,7 @@
 <button class="artist-card artist-card--music" type="button" aria-haspopup="dialog" data-artist="Flowrics" aria-label="Open Flowrics’s music catalogue"><div class="portrait"><img src="assets/flowrics-cover.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"><span class="card-index eyebrow">SC / 004</span></div><div class="artist-meta"><div><h3>Flowrics</h3><p>Music &amp; profile</p></div><span class="artist-play" aria-hidden="true">▶</span></div></button>
 <button class="artist-card artist-card--music" type="button" aria-haspopup="dialog" data-artist="Arth" aria-label="Open Arth’s music catalogue"><div class="portrait"><img src="assets/arth-cover.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%"><span class="card-index eyebrow">SC / 005</span></div><div class="artist-meta"><div><h3>Arth</h3><p>Music &amp; profile</p></div><span class="artist-play" aria-hidden="true">▶</span></div></button>
 <button class="artist-card" data-artist="Ruzzaaq" aria-label="View Ruzzaaq artist profile"><div class="portrait"><img src="assets/ruzzaaq-cover.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%"><span class="card-index eyebrow">SC / 006</span></div><div class="artist-meta"><div><h3>Ruzzaaq</h3><p>Profile and music coming soon</p></div><span class="arrow">↗</span></div></button>
-<button class="artist-card" data-artist="Raghav Singh" aria-label="View Raghav Singh artist profile"><div class="portrait"><img src="assets/raghav-cover.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%"><span class="card-index eyebrow">SC / 007</span></div><div class="artist-meta"><div><h3>Raghav Singh</h3><p>Profile and music coming soon</p></div><span class="arrow">↗</span></div></button>
+<button class="artist-card artist-card--music" type="button" aria-haspopup="dialog" data-artist="Raghav Singh" aria-label="Open Raghav Singh’s music catalogue"><div class="portrait"><img src="assets/raghav-cover.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%"><span class="card-index eyebrow">SC / 007</span></div><div class="artist-meta"><div><h3>Raghav Singh</h3><p>Music &amp; profile</p></div><span class="artist-play" aria-hidden="true">▶</span></div></button>
 <button class="artist-card" data-artist="Goli" aria-label="View Goli artist profile"><div class="portrait"><img src="assets/goli-cover.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"><span class="card-index eyebrow">SC / 008</span></div><div class="artist-meta"><div><h3>Goli</h3><p>Profile and music coming soon</p></div><span class="arrow">↗</span></div></button>
 <button class="artist-card" data-artist="Introwhat" aria-label="View Introwhat artist profile"><div class="portrait"><img src="assets/introwhat-cover.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%"><span class="card-index eyebrow">SC / 009</span></div><div class="artist-meta"><div><h3>Introwhat</h3><p>Profile and music coming soon</p></div><span class="arrow">↗</span></div></button>
 <button class="artist-card" data-artist="Ghatotkach" aria-label="View Ghatotkach artist profile"><div class="portrait"><span class="card-index eyebrow">SC / 010</span><span class="big-number">10</span><span class="crosshair" aria-hidden="true">+</span><span class="portrait-label eyebrow">Photograph coming soon</span></div><div class="artist-meta"><div><h3>Ghatotkach</h3><p>Profile and music coming soon</p></div><span class="arrow">↗</span></div></button>
@@ -225,9 +225,32 @@
     </div>
   </section>
 </template>
+<template id="catalogue-raghav">
+  <section class="artist-bio">
+    <h3 class="eyebrow">Bio</h3>
+    <p>Raghav Singh is a hip-hop artist featured in Shimla Cypher’s Hillmatic Cypher, Vol. 1.</p>
+  </section>
+  <section class="artist-music">
+    <h3 class="eyebrow">Music</h3>
+    <div class="release-list">
+      <section class="release">
+        <h4>Guzra Zamana</h4>
+        <div class="service-links">
+          <a class="service-link service-link--youtube" href="https://youtu.be/ESRbNBJRZW4" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-youtube"></use></svg>YouTube</a>
+        </div>
+      </section>
+      <section class="release">
+        <h4>Better till i die</h4>
+        <div class="service-links">
+          <a class="service-link service-link--spotify" href="https://open.spotify.com/track/3w0UCmtC3MEmbCvhtFdUYV" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-spotify"></use></svg>Spotify</a>
+        </div>
+      </section>
+    </div>
+  </section>
+</template>
 <dialog id="info-dialog" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title">Shimla Cypher</h2><button class="round" id="close-dialog" aria-label="Close dialog">×</button></div><div class="dialog-body" id="dialog-body"></div></dialog>
 <script src="config.js" defer></script>
-<script src="app.js?v=arth-catalogue" defer></script>
+<script src="app.js?v=raghav-catalogue" defer></script>
 <script src="carousel.js?v=carousel-20261117" defer></script>
 </body>
 </html>
