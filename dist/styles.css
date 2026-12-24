@@ -84,7 +84,20 @@ p:not(.eyebrow){font-style:italic}
 .artist-bio p { margin: 10px 0 0; }
 .artist-music .release-list { margin-top: 12px; }
 
-.signature { color: var(--paper); font: 600 16px/1.5 Arial, Helvetica, sans-serif; text-transform: none; letter-spacing: normal; }
-.signature-heart { color: #ff6c55; font-size: 1.2em; }
-.signature a { color: var(--yellow); text-decoration: underline; text-underline-offset: 4px; }
-@media (max-width: 650px) { .concept-strip span:last-child { display: inline; } .footer-end { flex-wrap: wrap; } }
+.footer-end { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 20px; }
+.footer-end .backtop { grid-column: 2; grid-row: 1; }
+.signature {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  min-width: 0;
+  padding: clamp(16px, 3vw, 32px) 0 8px;
+  color: var(--paper);
+  font: 700 clamp(28px, 4vw, 52px)/1.2 CypherDisplay, 'Arial Narrow', Impact, sans-serif;
+  letter-spacing: -.025em;
+  text-align: center;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+.signature-heart { color: #ff6c55; font-family: Arial, sans-serif; }
+.signature a { color: var(--yellow); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .12em; }
+@media (max-width: 650px) { .concept-strip span:last-child { display: inline; } }
