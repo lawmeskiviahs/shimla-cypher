@@ -131,6 +131,17 @@ p:not(.eyebrow){font-style:italic}
 }
 .signature-arrow svg { width: 22px; height: 22px; }
 .signature:hover .signature-arrow, .signature:focus-visible .signature-arrow { background: var(--yellow); color: var(--bg); transform: translate(3px, -3px); }
+@media (min-width: 651px) {
+  .signature-copy { flex: 1; justify-items: center; text-align: center; }
+  .signature-label { font-size: clamp(14px, 1.1vw, 17px); font-weight: 700; }
+  .signature-heart { font-size: 1.15em; }
+  .signature-name { transform: scaleX(1.2); }
+}
+@media (min-width: 900px) {
+  .signature { display: grid; grid-template-columns: 1fr auto 1fr; }
+  .signature-copy { grid-column: 2; }
+  .signature-action { grid-column: 3; justify-self: end; }
+}
 @media (max-width: 650px) {
   .concept-strip span:last-child { display: inline; }
   .signature { gap: 14px; margin-top: 32px; padding: 20px 16px; }
