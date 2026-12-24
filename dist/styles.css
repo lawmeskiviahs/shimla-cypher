@@ -83,3 +83,8 @@ p:not(.eyebrow){font-style:italic}
 .dialog-body :is(.artist-bio, .artist-profiles, .artist-music) > .eyebrow { margin-top: 0; }
 .artist-bio p { margin: 10px 0 0; }
 .artist-music .release-list { margin-top: 12px; }
+
+.signature { color: var(--paper); font: 600 16px/1.5 Arial, Helvetica, sans-serif; text-transform: none; letter-spacing: normal; }
+.signature-heart { color: #ff6c55; font-size: 1.2em; }
+.signature a { color: var(--yellow); text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 650px) { .concept-strip span:last-child { display: inline; } .footer-end { flex-wrap: wrap; } }
