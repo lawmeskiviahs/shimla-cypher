@@ -101,6 +101,7 @@ const artistCatalogues = new Map([
   ['Neeraj D Champ', qs('#catalogue-neeraj-d-champ').innerHTML],
   ['Keedverse', qs('#catalogue-keedverse').innerHTML],
   ['Flowrics', qs('#catalogue-flowrics').innerHTML],
+  ['Arth', qs('#catalogue-arth').innerHTML],
 ]);
 
 qsa('[data-artist]').forEach((button) => button.addEventListener('click', () => {

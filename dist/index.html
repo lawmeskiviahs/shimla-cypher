@@ -40,7 +40,7 @@
   <div class="artist-meta"><div><h3>Eddey</h3><p>Music &amp; profile</p></div><span class="artist-play" aria-hidden="true">▶</span></div>
 </button>
 <button class="artist-card artist-card--music" type="button" aria-haspopup="dialog" data-artist="Flowrics" aria-label="Open Flowrics’s music catalogue"><div class="portrait"><img src="assets/flowrics-cover.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"><span class="card-index eyebrow">SC / 004</span></div><div class="artist-meta"><div><h3>Flowrics</h3><p>Music &amp; profile</p></div><span class="artist-play" aria-hidden="true">▶</span></div></button>
-<button class="artist-card" data-artist="Arth" aria-label="View Arth artist profile"><div class="portrait"><img src="assets/arth-cover.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%"><span class="card-index eyebrow">SC / 005</span></div><div class="artist-meta"><div><h3>Arth</h3><p>Profile and music coming soon</p></div><span class="arrow">↗</span></div></button>
+<button class="artist-card artist-card--music" type="button" aria-haspopup="dialog" data-artist="Arth" aria-label="Open Arth’s music catalogue"><div class="portrait"><img src="assets/arth-cover.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%"><span class="card-index eyebrow">SC / 005</span></div><div class="artist-meta"><div><h3>Arth</h3><p>Music &amp; profile</p></div><span class="artist-play" aria-hidden="true">▶</span></div></button>
 <button class="artist-card" data-artist="Ruzzaaq" aria-label="View Ruzzaaq artist profile"><div class="portrait"><img src="assets/ruzzaaq-cover.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%"><span class="card-index eyebrow">SC / 006</span></div><div class="artist-meta"><div><h3>Ruzzaaq</h3><p>Profile and music coming soon</p></div><span class="arrow">↗</span></div></button>
 <button class="artist-card" data-artist="Raghav Singh" aria-label="View Raghav Singh artist profile"><div class="portrait"><img src="assets/raghav-cover.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%"><span class="card-index eyebrow">SC / 007</span></div><div class="artist-meta"><div><h3>Raghav Singh</h3><p>Profile and music coming soon</p></div><span class="arrow">↗</span></div></button>
 <button class="artist-card" data-artist="Goli" aria-label="View Goli artist profile"><div class="portrait"><img src="assets/goli-cover.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"><span class="card-index eyebrow">SC / 008</span></div><div class="artist-meta"><div><h3>Goli</h3><p>Profile and music coming soon</p></div><span class="arrow">↗</span></div></button>
@@ -196,9 +196,32 @@
     </div>
   </section>
 </template>
+<template id="catalogue-arth">
+  <section class="artist-bio">
+    <h3 class="eyebrow">Bio</h3>
+    <p>Arth, also known as Prince Thakur, is a hip-hop artist and co-founder of Shimla Cypher.</p>
+  </section>
+  <section class="artist-music">
+    <h3 class="eyebrow">Music</h3>
+    <div class="release-list">
+      <section class="release">
+        <h4>Bin Khwaab</h4>
+        <div class="service-links">
+          <a class="service-link service-link--spotify" href="https://open.spotify.com/track/5p8k7vo9Dt87jbELKCHmpD" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-spotify"></use></svg>Spotify</a>
+        </div>
+      </section>
+      <section class="release">
+        <h4>WHODAFUQ</h4>
+        <div class="service-links">
+          <a class="service-link service-link--spotify" href="https://open.spotify.com/track/4ngaE857gnwPFAnaoFXRTl" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-spotify"></use></svg>Spotify</a>
+        </div>
+      </section>
+    </div>
+  </section>
+</template>
 <dialog id="info-dialog" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title">Shimla Cypher</h2><button class="round" id="close-dialog" aria-label="Close dialog">×</button></div><div class="dialog-body" id="dialog-body"></div></dialog>
 <script src="config.js" defer></script>
-<script src="app.js?v=flowrics-catalogue" defer></script>
+<script src="app.js?v=arth-catalogue" defer></script>
 <script src="carousel.js?v=carousel-20261117" defer></script>
 </body>
 </html>
