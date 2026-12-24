@@ -150,3 +150,16 @@ p:not(.eyebrow){font-style:italic}
   .signature-arrow { width: 38px; height: 38px; font-size: 20px; }
 }
 @media (max-width: 350px) { .signature-action > span:first-child { display: none; } }
+
+/* Device-independent interface icons. */
+.icon { display: inline-block; width: 1em; height: 1em; flex: none; vertical-align: -.125em; }
+.arrow { display: inline-flex; align-items: center; justify-content: center; }
+.round { width: 44px; height: 44px; flex-shrink: 0; }
+.round .icon { width: 20px; height: 20px; }
+.menu-toggle { min-height: 44px; }
+.menu-toggle .icon { width: 15px; height: 15px; margin-left: 4px; }
+.artist-play .icon { width: 16px; height: 16px; }
+.signature-heart .icon { width: 1em; height: 1em; }
+.backtop .icon { width: 13px; height: 13px; }
+.ticker i .icon { width: 18px; height: 18px; }
+@media (max-width: 650px) { .round { width: 44px; height: 44px; } }

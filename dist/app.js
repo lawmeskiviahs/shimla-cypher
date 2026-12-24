@@ -1,5 +1,13 @@
 'use strict';
 
+const interfaceIcons = {
+  play: `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 5 11 7-11 7z" fill="currentColor" stroke="none"/></svg>`,
+  pause: `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5v14M15 5v14" stroke-width="2.5"/></svg>`,
+  plus: `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg>`,
+  close: `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>`,
+  arrowUpRight: `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 19 19 5M7 5h12v12"/></svg>`,
+};
+
 const qs = (selector) => document.querySelector(selector);
 const qsa = (selector) => [...document.querySelectorAll(selector)];
 const config = window.CYPHER_CONFIG;
@@ -29,7 +37,7 @@ function go(next, announce = true) {
 }
 
 function pauseUI() {
-  qs('#pause').textContent = paused ? '▶' : 'Ⅱ';
+  qs('#pause').innerHTML = paused ? interfaceIcons.play : interfaceIcons.pause;
   qs('#pause').setAttribute('aria-label', paused ? 'Play slideshow' : 'Pause slideshow');
   qs('#pause').setAttribute('aria-pressed', String(paused));
   setTimer();
@@ -66,13 +74,13 @@ qs('.hero').addEventListener('touchend', (event) => {
 const menu = qs('.menu-toggle');
 function closeMenu() {
   menu.setAttribute('aria-expanded', 'false');
-  menu.textContent = 'Menu +';
+  menu.innerHTML = `Menu ${interfaceIcons.plus}`;
   qs('.nav').classList.remove('open');
 }
 menu.addEventListener('click', () => {
   const open = menu.getAttribute('aria-expanded') !== 'true';
   menu.setAttribute('aria-expanded', String(open));
-  menu.textContent = open ? 'Close ×' : 'Menu +';
+  menu.innerHTML = open ? `Close ${interfaceIcons.close}` : `Menu ${interfaceIcons.plus}`;
   qs('.nav').classList.toggle('open', open);
 });
 qsa('.nav a').forEach((link) => link.addEventListener('click', closeMenu));
@@ -134,7 +142,7 @@ function openContact(trigger) {
       <label for="contact-message">Your message</label>
       <textarea id="contact-message" name="message" rows="4" maxlength="5000" required></textarea>
       <p class="contact-hint">Opens your email app with a draft addressed to <a href="mailto:shimlacxpher@gmail.com">shimlacxpher@gmail.com</a>. Send it from there.</p>
-      <button class="btn" type="submit">Continue to email <span class="arrow">↗</span></button>
+      <button class="btn" type="submit">Continue to email <span class="arrow" aria-hidden="true">${interfaceIcons.arrowUpRight}</span></button>
       <p id="contact-status" role="status"></p>
     </form>`, trigger);
   qs('#contact-form').addEventListener('submit', (event) => {
