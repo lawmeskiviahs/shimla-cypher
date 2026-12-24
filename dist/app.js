@@ -103,6 +103,7 @@ const artistCatalogues = new Map([
   ['Flowrics', qs('#catalogue-flowrics').innerHTML],
   ['Arth', qs('#catalogue-arth').innerHTML],
   ['Raghav Singh', qs('#catalogue-raghav').innerHTML],
+  ['Goli', qs('#catalogue-goli').innerHTML],
 ]);
 
 qsa('[data-artist]').forEach((button) => button.addEventListener('click', () => {
